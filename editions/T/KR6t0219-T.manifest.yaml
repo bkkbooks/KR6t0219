@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0219/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0219/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0219_001-T.yaml, hash: 'sha256:eeb44d2080ee4ef567bf15bdc9a32160870b4c4c49a7b19af62f21332b39fb3c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0219_001-T.markers.yaml, hash: 'sha256:6a4017aec3c929afeffd74b98090ac51dad9f9efa4c963b053701d58aafc13b8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1930
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0219_T_001-0009c04.h.1
+    span:
+    - body
+    - 0
+    - 1930
+  label: 字義
+  type: section
+  level: 2
+metadata:
+  title: <siddham>vaM</siddham>字義
+  identifiers:
+    krp: KR6t0219
+    canon: T
+    vol: '79'
+    'no': '2513'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0219.xml
+  edition:
+    short: T
+hash: sha256:7757053d7d608dbda92f458f087f576e36d1d7fea37a3f886ae1958e9ba2f10d
